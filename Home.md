@@ -1,1 +1,1 @@
-Select an article from the side bar.
+Search or select an article from the side bar.
