@@ -10,7 +10,7 @@ There should also be worked into orchestration tools which reload services (Pupp
 ## BIND
 `named-checkconf /etc/named.conf`
 
-Debian Interfaces:
+## Debian Interfaces
 `ifreload -as`
 
 ## dhcpd
