@@ -10,6 +10,8 @@ There should also be worked into orchestration tools which reload services (Pupp
 ## BIND
 `named-checkconf /etc/named.conf`
 
+`named-checkzone example.com /var/named/example.com.zone`
+
 ## Debian Interfaces
 `ifreload -as`
 
